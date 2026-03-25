@@ -1,0 +1,270 @@
+{
+  "facilities": [
+    {
+      "id": "facility-meeting-1",
+      "name": "소회의실1",
+      "category": "회의공간",
+      "maxCapacity": 6,
+      "imageDataUrl": "",
+      "description": "",
+      "equipmentMode": "none",
+      "sortOrder": 10
+    },
+    {
+      "id": "facility-meeting-2",
+      "name": "소회의실2",
+      "category": "회의공간",
+      "maxCapacity": 6,
+      "imageDataUrl": "",
+      "description": "",
+      "equipmentMode": "none",
+      "sortOrder": 20
+    },
+    {
+      "id": "facility-meeting-3",
+      "name": "중회의실1",
+      "category": "회의공간",
+      "maxCapacity": 8,
+      "imageDataUrl": "",
+      "description": "",
+      "equipmentMode": "none",
+      "sortOrder": 30
+    },
+    {
+      "id": "facility-meeting-4",
+      "name": "중회의실2",
+      "category": "회의공간",
+      "maxCapacity": 8,
+      "imageDataUrl": "",
+      "description": "",
+      "equipmentMode": "none",
+      "sortOrder": 40
+    },
+    {
+      "id": "facility-meeting-5",
+      "name": "대회의실",
+      "category": "회의공간",
+      "maxCapacity": 12,
+      "imageDataUrl": "",
+      "description": "",
+      "equipmentMode": "none",
+      "sortOrder": 50
+    },
+    {
+      "id": "facility-studio-1",
+      "name": "다목적 스튜디오",
+      "category": "제작지원시설_스튜디오",
+      "maxCapacity": 7,
+      "imageDataUrl": "",
+      "description": "",
+      "equipmentMode": "quantity",
+      "sortOrder": 60
+    },
+    {
+      "id": "facility-studio-2",
+      "name": "녹음 스튜디오",
+      "category": "제작지원시설_스튜디오",
+      "maxCapacity": 4,
+      "imageDataUrl": "",
+      "description": "",
+      "equipmentMode": "none",
+      "sortOrder": 70
+    },
+    {
+      "id": "facility-studio-3",
+      "name": "360° 스튜디오",
+      "category": "제작지원시설_스튜디오",
+      "maxCapacity": 1,
+      "imageDataUrl": "",
+      "description": "",
+      "equipmentMode": "none",
+      "sortOrder": 80
+    },
+    {
+      "id": "facility-studio-4",
+      "name": "세미나실",
+      "category": "제작지원시설_스튜디오",
+      "maxCapacity": 40,
+      "imageDataUrl": "",
+      "description": "",
+      "equipmentMode": "quantity",
+      "sortOrder": 90
+    },
+    {
+      "id": "facility-edit-1",
+      "name": "영상편집실1",
+      "category": "제작지원시설_편집실",
+      "maxCapacity": 0,
+      "imageDataUrl": "",
+      "description": "",
+      "equipmentMode": "none",
+      "sortOrder": 100
+    },
+    {
+      "id": "facility-edit-2",
+      "name": "영상편집실2",
+      "category": "제작지원시설_편집실",
+      "maxCapacity": 2,
+      "imageDataUrl": "",
+      "description": "",
+      "equipmentMode": "single",
+      "sortOrder": 110
+    },
+    {
+      "id": "facility-edit-3",
+      "name": "랜더링실",
+      "category": "제작지원시설_편집실",
+      "maxCapacity": 2,
+      "imageDataUrl": "",
+      "description": "",
+      "equipmentMode": "single",
+      "sortOrder": 120
+    }
+  ],
+  "equipments": [
+    {
+      "id": "equip-studio-1",
+      "facilityId": "facility-studio-1",
+      "label": "시설 내 장비 미사용",
+      "maxQuantity": 1,
+      "unit": "개",
+      "inputType": "checkbox",
+      "sortOrder": 10
+    },
+    {
+      "id": "equip-seminar-1",
+      "facilityId": "facility-studio-4",
+      "label": "시설 내 장비 미사용",
+      "maxQuantity": 1,
+      "unit": "개",
+      "inputType": "checkbox",
+      "sortOrder": 20
+    },
+    {
+      "id": "equip-edit-1",
+      "facilityId": "facility-edit-2",
+      "label": "Window",
+      "maxQuantity": 1,
+      "unit": "개",
+      "inputType": "radio",
+      "sortOrder": 30
+    },
+    {
+      "id": "equip-render-1",
+      "facilityId": "facility-edit-3",
+      "label": "Window",
+      "maxQuantity": 1,
+      "unit": "개",
+      "inputType": "radio",
+      "sortOrder": 40
+    },
+    {
+      "id": "equip-studio-2",
+      "facilityId": "facility-studio-1",
+      "label": "외부 개인 장비 반입",
+      "maxQuantity": 1,
+      "unit": "개",
+      "inputType": "checkbox",
+      "sortOrder": 50
+    },
+    {
+      "id": "equip-seminar-2",
+      "facilityId": "facility-studio-4",
+      "label": "외부 개인 장비 반입",
+      "maxQuantity": 1,
+      "unit": "개",
+      "inputType": "checkbox",
+      "sortOrder": 60
+    },
+    {
+      "id": "equip-edit-2",
+      "facilityId": "facility-edit-2",
+      "label": "Mac",
+      "maxQuantity": 1,
+      "unit": "개",
+      "inputType": "radio",
+      "sortOrder": 70
+    },
+    {
+      "id": "equip-render-2",
+      "facilityId": "facility-edit-3",
+      "label": "Mac",
+      "maxQuantity": 1,
+      "unit": "개",
+      "inputType": "radio",
+      "sortOrder": 80
+    },
+    {
+      "id": "equip-studio-3",
+      "facilityId": "facility-studio-1",
+      "label": "[마이크] Shotgun Microphone (MKH416)",
+      "maxQuantity": 2,
+      "unit": "대",
+      "inputType": "select",
+      "sortOrder": 90
+    },
+    {
+      "id": "equip-seminar-3",
+      "facilityId": "facility-studio-4",
+      "label": "무선 마이크",
+      "maxQuantity": 1,
+      "unit": "대",
+      "inputType": "select",
+      "sortOrder": 100
+    },
+    {
+      "id": "equip-studio-4",
+      "facilityId": "facility-studio-1",
+      "label": "[마이크] Wireless Microphone (SONY UWP-D21)",
+      "maxQuantity": 2,
+      "unit": "대",
+      "inputType": "select",
+      "sortOrder": 110
+    },
+    {
+      "id": "equip-seminar-4",
+      "facilityId": "facility-studio-4",
+      "label": "유선 마이크",
+      "maxQuantity": 2,
+      "unit": "대",
+      "inputType": "select",
+      "sortOrder": 120
+    },
+    {
+      "id": "equip-studio-5",
+      "facilityId": "facility-studio-1",
+      "label": "[카메라] 미러리스 카메라-1 (SONY α7SⅡ)",
+      "maxQuantity": 2,
+      "unit": "대",
+      "inputType": "select",
+      "sortOrder": 130
+    },
+    {
+      "id": "equip-seminar-5",
+      "facilityId": "facility-studio-4",
+      "label": "오디오 연결 (노트북 등 장비 개별 지참)",
+      "maxQuantity": 1,
+      "unit": "건",
+      "inputType": "checkbox",
+      "sortOrder": 140
+    },
+    {
+      "id": "equip-studio-6",
+      "facilityId": "facility-studio-1",
+      "label": "[카메라] 시네마 라인 SONY PXW-FX9K",
+      "maxQuantity": 2,
+      "unit": "대",
+      "inputType": "select",
+      "sortOrder": 150
+    },
+    {
+      "id": "equip-studio-7",
+      "facilityId": "facility-studio-1",
+      "label": "[기타] 트라이포드",
+      "maxQuantity": 2,
+      "unit": "개",
+      "inputType": "select",
+      "sortOrder": 160
+    }
+  ]
+}
